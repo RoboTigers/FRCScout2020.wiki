@@ -27,3 +27,10 @@ If you'd like to contribute to this repository you will need to install git on y
 
 You may want to install an editor (such as [Visual Code Studio](https://code.visualstudio.com/download)or [Sublime](https://www.sublimetext.com/download)) to help with your development but it is not required (you can edit the src code any way you like).
 
+# Heroku Setup
+
+If you will want to deploy your changes to your own personal Heroku you can create an account here:
+
+And you will need to install the Heroku CLI on your local. Follow instructions here:
+
+[https://devcenter.heroku.com/articles/heroku-cli](https://devcenter.heroku.com/articles/heroku-cli)
