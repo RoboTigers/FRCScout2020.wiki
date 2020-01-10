@@ -10,15 +10,35 @@ We are using a simple [Fork & Pull Workflow](https://guides.github.com/activitie
 
 **Git Remotes**
 
-How do we manage all these repositories? Well our local git commands will work on our local git repository (git diff, git commit, etc) but how do we reach our Fork repo and the RoboTigers repo on Github? The answer is using "remotes" in git.
+How do we manage all these repositories? Well our local git commands will work on our local git repository (git diff, git commit, etc) but how do we reach our Fork repo and the RoboTigers repo on Github? The answer is using "remotes" in git. The standard name for remotes you will need in a Fork & Pull workflow are "origin" and "upstream".
 
-When you did your clone of your fork, git automatically created for you a _remote_ to your fork; it is called **origin**. If you use the `git remote -v` command you show see something like this:
+origin
 
-`/Users/sharon/RoboTigers/FRCScout2020$ git remote -v  `  
-`origin	https://github.com/sharonkass/FRCScout2020.git (fetch)  `  
-`origin	https://github.com/sharonkass/FRCScout2020.git (push)  `  
+When you did your clone of your fork, git automatically created for you a _remote_ to your Fork in Github; it is called **origin**. If you use the `git remote -v` command you show see something like this:
+
+`/Users/sharon/RoboTigers/FRCScout2020$ git remote -v`\
+`origin	https://github.com/sharonkass/FRCScout2020.git (fetch)`\
+`origin	https://github.com/sharonkass/FRCScout2020.git (push)`\
 
 Make sure this origin fork points to YOUR github fork (not RoboTigers repo or any other developer's repo).
+
+upstream
+
+You will need to create a remote which points to the RoboTigers Github repo. You should create this remote:
+
+`git remote add upstream https://github.com/RoboTigers/FRCScout2020.git`
+
+Now when you list your remotes you will see upstream as well:
+
+`/Users/sharon/RoboTigers/FRCScout2020$ git remote -v`\
+`origin	https://github.com/sharonkass/FRCScout2020.git (fetch)`\
+`origin	https://github.com/sharonkass/FRCScout2020.git (push)`\
+`upstream	https://github.com/RoboTigers/FRCScout2020.git (fetch)`\
+`upstream	https://github.com/RoboTigers/FRCScout2020.git (push)`
+
+Branches
+
+We will not be using branches. It adds confusion for our simple project. Your fork is a branch and it's default name is "master". So your local git repo is using the default branch named "master" and your Fork on Github has a default branch named "master" and ditto for the RoboTigers repo. You do not need to do anything but it is important to know since we will refer to "master" when we do our git pushes.
 
 **Other Developers**
 
