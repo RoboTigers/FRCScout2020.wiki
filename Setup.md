@@ -19,6 +19,11 @@ TODO: Add instructions for PostgreSQL once we add that
 
 # Additional setup if you want to contribute
 
+## Git
+
 If you'd like to contribute to this repository you will need to install git on your local. You can follow the instructions here: [https://git-scm.com/book/en/v2/Getting-Started-Installing-Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git). You will only need the cli (Command Line Interface) but if you prefer to use the git app gui that is up to you.
 
+## IDE or Editor
+
+You may want to install an editor (such as [Visual Code Studio](https://code.visualstudio.com/download)or [Sublime](https://www.sublimetext.com/download)) to help with your development but it is not required (you can edit the src code any way you like).
 
