@@ -47,3 +47,20 @@ This will start the Express Node.js server. If you change the code you will have
 This will start the Express Node.js server. If you change the code you will see that nodemon automatically picks up your code change. That is, you do not have to stop and restart after each code change. 
 
 You can keep this terminal window open and running while you (in another window) write your code.
+
+## Step 3: Run the client
+
+Either using another terminal window or using Visual Studio Code go into the client directory:
+
+`cd FRCScout2020/client`
+
+and start the client using npm:
+
+`npm start`
+
+This will compile the code and open a browser to your local app:
+
+[http://localhost:3000/](http://localhost:3000/)
+
+
+Congratulations, the app is now running locally on your laptop/PC !!
