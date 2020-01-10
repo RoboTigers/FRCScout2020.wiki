@@ -1,6 +1,6 @@
 # Contributing to Github
 
-If you'd like to make changes to the source code and have your changes available on the RoboTiger Heroku site then please follow these steps.
+If you'd like to make changes to the source code and have your changes available on the RoboTigers Heroku site then please follow these steps.
 
 ## Overview
 
@@ -60,13 +60,29 @@ From the terminal window:
 
 This will pull any changes from RoboTigers github (upstream) into your local git repo. You must make sure to resolve any conflicts.
 
-## Step 2: Make sure your code diffs are what you expect
+## Step 2: Stage your change and Make sure your code diffs are what you expect
+
+You can see what git thinks about the current state of your local repo:
+
+`cd FRCScout 2020`
+
+`git status`
+
+You will notice your changes are not staged. You can add them using:
+
+`git add .`  <-- The dot indicates your current directory and is recursive
 
 Sometimes we make code changes that we want to remove later (such as quick/local debugging stuff) and we forget to remove. We want to make sure that the code changes we submit are what we expect. Please use the Source Control feature of your IDE/Editor (or using `git diff` command line) to _eyeball all your changes_. Now is the time to clean up anything.
 
 ## Step 2: Make sure your code works properly in your local
 
 ## Step 3: Commit your changes to your local git repo
+
+You can save your changes (commit them) in your local git repo. Please use a proper message which is descriptive.
+
+`git commit -m"Add button to save Pit data"`
+
+Now your changes are safely stored in your local git. But your changes are only local, only on your laptop/PC. You must get them up to Github. If your laptop is lost then so are your changes.
 
 ## Step 4: Push your changes to your Github fork (push origin master)
 
