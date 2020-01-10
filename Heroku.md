@@ -16,4 +16,14 @@ It may be helpful for you to test your code in your own personal Heroku so you c
 
 [https://signup.heroku.com/login](https://signup.heroku.com/login)
 
-Once you are logged in (on your browser) you can click the "New" button (near the upper right corner of your screen) and Create New App. I called my "sharon-scout-2020", you can call your app anything you like as long as it is unique.
+Now that you have a login you will need to install the Heroku CLI on your local laptop/PC:
+
+[https://devcenter.heroku.com/articles/heroku-cli](https://devcenter.heroku.com/articles/heroku-cli)
+
+Now you can create your personal heroku scout app from a Terminal Command:
+
+  `cd FRCScout`
+
+  `heroku login`  _<-- This will open a browser so just login from the browser and then come back to the terminal_
+
+  `heroku create <your app name>` <-- _I called my "sharon-scout-2020", you can call your app anything you like as long as it is unique_
