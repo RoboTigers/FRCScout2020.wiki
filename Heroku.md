@@ -1,6 +1,6 @@
 # Heroku
 
-[https://www.heroku.com/what](Heroku) is a Cloud platform we are using for our scouting app. 
+[Heroku](https://www.heroku.com/what) is a Cloud platform we are using for our scouting app. 
 
 # RoboTigers Heroko
 
