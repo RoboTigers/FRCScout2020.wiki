@@ -29,7 +29,7 @@ You may want to install an editor (such as [Visual Code Studio](https://code.vis
 
 # Heroku Setup
 
-If you will want to deploy your changes to your own personal Heroku you can create an account here:
+If you will want to deploy your changes to your own personal Heroku you can create an account here: [https://signup.heroku.com/login](https://signup.heroku.com/login)
 
 And you will need to install the Heroku CLI on your local. Follow instructions here:
 
