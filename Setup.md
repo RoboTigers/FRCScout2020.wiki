@@ -17,5 +17,8 @@ If you already have XCode installed then great. If not then you can install it b
 TODO: Add instructions for PostgreSQL once we add that
 
 
+# Additional setup if you want to contribute
+
+If you'd like to contribute to this repository you will need to install git on your local. You can follow the instructions here: [https://git-scm.com/book/en/v2/Getting-Started-Installing-Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git). You will only need the cli (Command Line Interface) but if you prefer to use the git app gui that is up to you.
 
 
