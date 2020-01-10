@@ -76,6 +76,10 @@ Sometimes we make code changes that we want to remove later (such as quick/local
 
 ## Step 2: Make sure your code works properly in your local
 
+Please follow the steps in the [Running the app locally](https://github.com/RoboTigers/FRCScout2020/wiki/Running-The-App-Locally) wiki to make sure your changes work in your local. 
+
+It is fine to commit your changes locally and even push them to your Fork on Github (origin) to store them. But NEVER NEVER submit a Pull Request to have your Fork changes merged into the RoboTigers repo until you are sure they work properly.
+
 ## Step 3: Commit your changes to your local git repo
 
 You can save your changes (commit them) in your local git repo. Please use a proper message which is descriptive.
