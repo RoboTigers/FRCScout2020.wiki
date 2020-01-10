@@ -22,8 +22,35 @@ Now that you have a login you will need to install the Heroku CLI on your local 
 
 Now you can create your personal heroku scout app from a Terminal Command:
 
-  `cd FRCScout`
+  `cd FRCScout2020`
 
   `heroku login`  _<-- This will open a browser so just login from the browser and then come back to the terminal_
 
   `heroku create <your app name>` <-- _I called my "sharon-scout-2020", you can call your app anything you like as long as it is unique_
+
+Once you create your heroku app via the command line you will notice that a new git remote (heroku) was automated created for you. If you list your remotes you will see:
+
+`/Users/sharon/RoboTigers/FRCScout2020$ git remote -v`\
+`heroku	https://git.heroku.com/sharon-scout-2020.git (fetch)`\
+`heroku	https://git.heroku.com/sharon-scout-2020.git (push)`\
+`origin	https://github.com/sharonkass/FRCScout2020.git (fetch)`\
+`origin	https://github.com/sharonkass/FRCScout2020.git (push)`\
+`upstream	https://github.com/RoboTigers/FRCScout2020.git (fetch)`\
+`upstream	https://github.com/RoboTigers/FRCScout2020.git (push)`
+
+Also you will see the URL to your app in the output of your "heroku create" command. If you want to see your code running in your personal heroku you just need to push your local git to your heroku remote:
+
+`cd FRCScout2020`
+
+`git push heroku master`
+
+Then visit your url. You can either open it in a browser (something like: [https://sharon-scout-2020.herokuapp.com/](https://sharon-scout-2020.herokuapp.com/) but of course your app name) or you can just type at the terminal command line:
+
+`heroku open`   _<-- This will open a browser to your heroku url_
+
+If you want to watch the logs from your app running in heroku (in other words, the same output you'd see locally) you can:
+
+`heroku  logs --tail`
+
+
+
