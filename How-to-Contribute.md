@@ -14,6 +14,10 @@ How do we manage all these repositories? Well our local git commands will work o
 
 When you did your clone of your fork, git automatically created for you a _remote_ to your fork; it is called **origin**. If you use the `git remote -v` command you show see something like this:
 
+`/Users/sharon/RoboTigers/FRCScout2020$ git remote -v  `  
+`origin	https://github.com/sharonkass/FRCScout2020.git (fetch)  `  
+`origin	https://github.com/sharonkass/FRCScout2020.git (push)  `  
+
 Make sure this origin fork points to YOUR github fork (not RoboTigers repo or any other developer's repo).
 
 **Other Developers**
