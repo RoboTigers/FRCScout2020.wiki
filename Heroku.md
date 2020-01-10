@@ -12,3 +12,8 @@ The app is automatically released to this platform upon every merged Pull Reques
 
 # Your personal Heroku
 
+It may be helpful for you to test your code in your own personal Heroku so you can give that link to testers and collaborators. You can sign up for a free account here: 
+
+[https://signup.heroku.com/login](https://signup.heroku.com/login)
+
+Once you are logged in (on your browser) you can click the "New" button (near the upper right corner of your screen) and Create New App. I called my "sharon-scout-2020", you can call your app anything you like as long as it is unique.
