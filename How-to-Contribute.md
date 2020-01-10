@@ -90,11 +90,28 @@ Now your changes are safely stored in your local git. But your changes are only 
 
 ## Step 4: Push your changes to your Github fork (push origin master)
 
+Once your changes are committed to your local git repo then you can push them to your Fork repo on GitHub:
+
+`git push origin master`
+
+This tells git to push the changes in your local git repo to the origin remote (using default master branch). Note that git pull only looks in your local git repo. That is, if you make changes but do not commit them then they are not included in the push to origin.
+
 ## Step 5: Submit a Github Pull Request
+
+Go to your forked repo on GitHub. For example: [https://github.com/sharonkass/FRCScout2020](https://github.com/sharonkass/FRCScout2020) (Make sure you see your git username in the URL)
+
+You will see a list of your commits. If you are ready to submit a Pull Request then click the "New Pull Request" button. (Take all defaults, do not change any buttons or anything)  
+
+You can scroll down and eyeball your changes. If everything looks good then click Submit.
 
 ## Step 6: Assign a reviewer
 
-## Step 7: Respond to review and reach out to admin for merge
+Make sure to specify a reviewer. All Pull Requests require code review. Click "Reviewer" and select the name of the person you want to review your code.
 
-## Step 8: Confirm your changes on RoboTigers Heroku
+The reviewer may have questions about your code or may ask you to make changes. These discussions happen directly on Github. Once the reviewer is satisfied they will click "Approve" and submit their review.
 
+## Step 7: Confirm your changes on RoboTigers Heroku
+
+Once your Pull Request is approved nothing happens. It must be merged into the RoboTigers repo. The admin(s) will be notified and should quickly merge it for you. You can always reach out to them with a reminder :)
+
+Once the repo admin merges your Pull Request code changes into the RoboTigers repo then a Heroku build will be kicked off. It should not take more than 5 minutes but be patient. You can follow progress of the Heroku release: [https://dashboard.heroku.com/apps/robotigers-scout-2020/activity](https://dashboard.heroku.com/apps/robotigers-scout-2020/activity) if you have the password for the RoboTigers Heroku login. It can be confusing though and risky if you also have your own heroku account so it is best to just wait. Reach out to an admin if you think it is taking too long.
