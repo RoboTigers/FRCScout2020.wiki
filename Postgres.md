@@ -69,3 +69,19 @@ You need to create the tables in your Heroku database and add some initial data 
 
 You should actually type in DATABASE_URL; don't try to replace it with some value. This is the name of the environment variable heroku will use to connect to your heroku database.
 
+## Testing
+
+When you run your local app you can examine the database to see the rows being added:
+
+`psql -d scout2020 -U robotiger` \
+`=> \dt    (list the tables)` \
+`=> select * from match;`
+
+
+You can also connect to your heroku database:
+
+`heroku pg:psql postgresql-trapezoidal-95582` \
+`=> \dt    (list the tables)` \
+`=> select * from match;`
+
+Don't be alarmed that the database name is DATABASE (and not scout2020). It's okay; we are using PG defaults for our free hobby-dev Heroku plan :)
