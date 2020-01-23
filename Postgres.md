@@ -41,6 +41,17 @@ Okay now you are ready to run the app locally. You will see this in the console 
 
 `postgresql://robotiger:robo1796@localhost:5432/scout2020`
 
+### Database Configuration
+
+You will need the following env vars set to the database:
+
+* DB_USER
+* DB_PASSWORD
+* DB_HOST
+* DB_PORT
+* DB_DATABASE
+
+Please reach out to the app admin for these details. You can create a .env file in your repo (.gitignore it) or set the env vars outside the repo.
 
 ## Heroku
 
