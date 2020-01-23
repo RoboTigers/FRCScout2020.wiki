@@ -14,7 +14,12 @@ If you already have XCode installed then great. If not then you can install it b
 
 ## PostgreSQL
 
-TODO: Add instructions for PostgreSQL once we add that
+If you plan to run the web app locally on your PC then you will need to set up a PostgreSQL database. The first step is to install PostgreSQL: [https://www.postgresql.org/download/](https://www.postgresql.org/download/)
+
+Once the software is installed you can confirm by trying to run the 'psql' command:
+
+`psql --version`
+
 
 
 # Additional setup if you want to contribute
