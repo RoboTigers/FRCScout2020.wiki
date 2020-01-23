@@ -53,4 +53,4 @@ If you want to watch the logs from your app running in heroku (in other words, t
 `heroku  logs --tail`
 
 
-
+You will also need to provision a PostgreSQL database in your heroku. Follow the instructions in the Postgres wiki.
