@@ -39,3 +39,5 @@ If you will want to deploy your changes to your own personal Heroku you can crea
 And you will need to install the Heroku CLI on your local. Follow instructions here:
 
 [https://devcenter.heroku.com/articles/heroku-cli](https://devcenter.heroku.com/articles/heroku-cli)
+
+You will also need to provision a PostgreSQL database on your heroku. See the Postgres wiki for instructions.
