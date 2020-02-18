@@ -5,3 +5,8 @@ var AuthService = require('./services/auth_service.js')
 
 AuthService.SignUp('mgerrior', 'foobar', 'admin').then(() => { console.log('Account created'); });
 ```
+
+For local dev add a secret to **.env** by copying/pasting a key from https://randomkeygen.com/ (I used one of the CodeIgniter Encryption Keys):
+
+`APPLICATION_SECRET=SgkT5ZE7UHTTuFuWwwCRaFoujqx5kiNr`
+
