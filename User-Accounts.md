@@ -1,6 +1,8 @@
 Create an account locally or on Heroku using the AuthService like so inside a node monitor:
 
 ```javascript
+heroku run bash
+
 node
 
 > var AuthService = require('./services/auth_service.js')
