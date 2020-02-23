@@ -14,3 +14,5 @@ For local dev add a secret to **.env** by copying/pasting a key from https://ran
 
 `APPLICATION_SECRET=SgkT5ZE7UHTTuFuWwwCRaFoujqx5kiNr`
 
+`heroku config:set APPLICATION_SECRET=SgkT5ZE7UHTTuFuWwwCRaFoujqx5kiNr`
+
