@@ -96,3 +96,9 @@ You can also connect to your heroku database:
 `=> select * from match;`
 
 Don't be alarmed that the database name is DATABASE (and not scout2020). It's okay; we are using PG defaults for our free hobby-dev Heroku plan :)
+
+# Team Heroku PG
+
+Heroku PG username: robotiger
+Heroku PG passwd: (see admin)
+Heroku PG database: scout2020
